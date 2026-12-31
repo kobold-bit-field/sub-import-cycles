@@ -1,0 +1,1 @@
+Scans a directory glob of subtitle timing modules to detect circular imports, reporting cycles to stderr with a non-zero exit code and safely handling empty input.
